@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raveendra Kuchu | Certificate Gallery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Outfit:wght@300;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="moon" aria-hidden="true"></div>
+
+  <header>
+    <h1>Raveendra Kuchu</h1>
+    <p>My certificate gallery. Pick a frame, then explore it by torchlight.</p>
+  </header>
+
+  <main id="gallery"></main>
+
+  <dialog id="viewer" aria-label="Certificate viewer">
+    <div id="stage"></div>
+    <div id="dark"></div>
+    <div class="bar">
+      <strong id="caption"></strong>
+      <button id="prev">Previous</button>
+      <button id="next">Next</button>
+      <button id="lights">Lights on</button>
+      <a id="open" target="_blank" rel="noopener">Open original</a>
+      <button id="close">Close</button>
+    </div>
+    <p class="hint">Move to aim the torch. Scroll to resize the beam.</p>
+  </dialog>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
